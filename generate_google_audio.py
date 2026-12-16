@@ -20,7 +20,7 @@ def save(t,path):
   except Exception:
    if attempt==4:raise
    time.sleep(5*(attempt+1))
-for unit,items in enumerate([read('EMBEDDED'),split(read('paragraphs2')),split(read('paragraphs3'))],1):
+for unit,items in enumerate([read('EMBEDDED'),split(read('paragraphs2')),split(read('paragraphs3')),split(read('paragraphs4'))],1):
  for i,item in enumerate(items):
   save(item['text'],f'google-audio/{unit}/{i}.mp3')
   for c in sorted(set(item['text'])):
